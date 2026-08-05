@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="ssBottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD25C"/>
+      <stop offset="100%" stop-color="#FF9A2E"/>
+    </linearGradient>
+  </defs>
+  <rect x="125" y="30" width="50" height="28" rx="7" fill="#E67E00"/>
+  <path d="M95 58 h110 a14 14 0 0 1 14 14 v280 a18 18 0 0 1 -18 18 h-102 a18 18 0 0 1 -18 -18 v-280 a14 14 0 0 1 14 -14 z" fill="url(#ssBottle)"/>
+  <circle cx="150" cy="170" r="60" fill="#FFFFFF"/>
+  <circle cx="150" cy="170" r="26" fill="#FFB100"/>
+  <g stroke="#FFB100" stroke-width="6" stroke-linecap="round">
+    <line x1="150" y1="120" x2="150" y2="108"/>
+    <line x1="150" y1="220" x2="150" y2="232"/>
+    <line x1="100" y1="170" x2="88" y2="170"/>
+    <line x1="200" y1="170" x2="212" y2="170"/>
+    <line x1="115" y1="135" x2="106" y2="126"/>
+    <line x1="185" y1="135" x2="194" y2="126"/>
+    <line x1="115" y1="205" x2="106" y2="214"/>
+    <line x1="185" y1="205" x2="194" y2="214"/>
+  </g>
+  <text x="150" y="270" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#E67E00" text-anchor="middle">SolShield</text>
+  <text x="150" y="292" font-family="Verdana, sans-serif" font-size="13" fill="#FF9A2E" text-anchor="middle">SPF 50</text>
+</svg>

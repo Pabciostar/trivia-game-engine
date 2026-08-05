@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="pfsBottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5A8D9"/>
+      <stop offset="100%" stop-color="#C9439F"/>
+    </linearGradient>
+  </defs>
+  <rect x="122" y="32" width="56" height="30" rx="8" fill="#9E2E7B"/>
+  <path d="M92 62 h116 a15 15 0 0 1 15 15 v275 a22 22 0 0 1 -22 22 h-102 a22 22 0 0 1 -22 -22 v-275 a15 15 0 0 1 15 -15 z" fill="url(#pfsBottle)"/>
+  <ellipse cx="150" cy="200" rx="86" ry="82" fill="#FFFFFF"/>
+  <circle cx="122" cy="170" r="9" fill="#F5C9E7"/>
+  <circle cx="150" cy="155" r="13" fill="#F5C9E7"/>
+  <circle cx="180" cy="175" r="8" fill="#F5C9E7"/>
+  <text x="150" y="222" font-family="Verdana, sans-serif" font-size="21" font-weight="bold" fill="#9E2E7B" text-anchor="middle">PureFoam</text>
+  <text x="150" y="244" font-family="Verdana, sans-serif" font-size="13" fill="#C9439F" text-anchor="middle">SHAMPOO</text>
+</svg>

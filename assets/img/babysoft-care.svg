@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="bsBottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8E6F5"/>
+      <stop offset="100%" stop-color="#4FB8D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="120" y="35" width="60" height="30" rx="10" fill="#3A93AE"/>
+  <path d="M90 65 h120 a16 16 0 0 1 16 16 v265 a24 24 0 0 1 -24 24 h-104 a24 24 0 0 1 -24 -24 v-265 a16 16 0 0 1 16 -16 z" fill="url(#bsBottle)"/>
+  <ellipse cx="150" cy="205" rx="88" ry="80" fill="#FFFFFF"/>
+  <path d="M150 175 l9 18 20 3 -14 14 3 20 -18 -10 -18 10 3 -20 -14 -14 20 -3 z" fill="#FFC94D"/>
+  <text x="150" y="255" font-family="Verdana, sans-serif" font-size="19" font-weight="bold" fill="#3A93AE" text-anchor="middle">BabySoft</text>
+  <text x="150" y="275" font-family="Verdana, sans-serif" font-size="13" fill="#4FB8D9" text-anchor="middle">CARE · SHAMPOO</text>
+</svg>
