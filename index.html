@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trivia de Cuidado y Limpieza</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="icon" href="static/icons/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="static/icons/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="static/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="static/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="static/icons/favicon-16x16.png">
+    <link rel="manifest" href="static/icons/site.webmanifest">
+    <link rel="mask-icon" href="static/icons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="static/icons/favicon.ico">
+
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body>
+
+    <div class="contenedor-juego">
+        <h1 class="titulo">¿List@ para demostrar cuánto sabes de cuidado y limpieza?</h1>
+        <button id="btn-inicio" class="btn-inicio" onclick="iniciarJuego()">¡Comenzar desafío!</button>
+
+        <div id="pregunta-container" class="pregunta-card"></div>
+
+        <div id="resultado-container" class="resultado-card"></div>
+        <button id="btn-reiniciar" class="btn-reiniciar" onclick="iniciarJuego()">Volver a empezar</button>
+    </div>
+
+
+    <audio id="audio-acierto" src="assets/audio/efecto-acertar.mp3"></audio>
+    <audio id="audio-error" src="assets/audio/efecto-fallar.mp3"></audio>
+    <audio id="audio-victoria" src="assets/audio/musica-victoria.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
